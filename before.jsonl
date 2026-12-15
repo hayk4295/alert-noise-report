@@ -1,0 +1,5 @@
+{"service":"cart","rule":"slow-request"}
+{"service":"cart","rule":"slow-request"}
+{"service":"cart","rule":"slow-request"}
+{"service":"cart","rule":"slow-request"}
+{"service":"inventory","rule":"stale-cache"}

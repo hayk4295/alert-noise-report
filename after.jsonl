@@ -1,0 +1,3 @@
+{"service":"cart","rule":"slow-request"}
+{"service":"cart","rule":"slow-request"}
+{"service":"cart","rule":"queue-backlog"}
